@@ -7450,5 +7450,113 @@
       "air_quality": "Air quality is good. No precautions needed."
     },
     "recommendation_llm": "It\u2019s going to be warm and humid, so wear light, breathable clothing and consider a light jacket for the cooler evening. Bring an umbrella or raincoat tomorrow, as there\u2019s a 76\u202f% chance of rain, and sunscreen isn\u2019t necessary today since the UV index is 0.0. Air quality is good (category\u202f1), so no special precautions are needed."
+  },
+  {
+    "location": "makati",
+    "date": "2026-12-11",
+    "weather": {
+      "temperature": 28.3,
+      "apparent_temperature": 31.3,
+      "humidity": 71,
+      "precipitation": 0.0,
+      "condition": "Clear",
+      "wind_speed": 13.0,
+      "uv_index": 0.0,
+      "us_aqi_category": 1,
+      "pm10": 5.4,
+      "pm2_5": 4.3
+    },
+    "forecast": {
+      "date": "2026-12-12",
+      "temperature_max": 31.3,
+      "temperature_min": 25.9,
+      "precipitation_probability_max": 8,
+      "condition": "Sunny",
+      "uv_index_max": 8.6
+    },
+    "air_quality": {
+      "pm10": 5.4,
+      "pm2_5": 4.3,
+      "us_aqi_category": 1
+    },
+    "recommendation_rule": {
+      "clothing": "Wear light clothing, like shorts and a t-shirt.",
+      "sun_protection": "Low UV index. Minimal sun protection required.",
+      "rain_gear": "Light chance of rain. Consider bringing an umbrella.",
+      "air_quality": "Air quality is good. No precautions needed."
+    },
+    "recommendation_llm": "It\u2019s already warm, so light, breathable clothing\u2014think shorts or a sundress\u2014and a hat will keep you comfortable. An umbrella is probably overkill with only an 8\u202f% chance of rain, but a light jacket could be handy if the humidity feels heavy; sunscreen isn\u2019t necessary today since the UV index is 0.0. Air quality is good (category\u202f1), so no special precautions are needed."
+  },
+  {
+    "location": "baguio",
+    "date": "2026-12-11",
+    "weather": {
+      "temperature": 18.1,
+      "apparent_temperature": 19.8,
+      "humidity": 95,
+      "precipitation": 0.34,
+      "condition": "Patchy rain nearby",
+      "wind_speed": 4.0,
+      "uv_index": 0.0,
+      "us_aqi_category": 1,
+      "pm10": 7.6,
+      "pm2_5": 7.3
+    },
+    "forecast": {
+      "date": "2026-12-12",
+      "temperature_max": 25.8,
+      "temperature_min": 14.0,
+      "precipitation_probability_max": 8,
+      "condition": "Sunny",
+      "uv_index_max": 8.5
+    },
+    "air_quality": {
+      "pm10": 7.6,
+      "pm2_5": 7.3,
+      "us_aqi_category": 1
+    },
+    "recommendation_rule": {
+      "clothing": "Wear a light jacket or sweater.",
+      "sun_protection": "Low UV index. Minimal sun protection required.",
+      "rain_gear": "Light chance of rain. Consider bringing an umbrella.",
+      "air_quality": "Air quality is good. No precautions needed."
+    },
+    "recommendation_llm": "It\u2019ll be comfortably warm tomorrow with highs around 26\u202f\u00b0C, so a light shirt and shorts or a breathable blouse will keep you cool. There\u2019s only a small 8\u202f% chance of rain, so an umbrella is probably unnecessary, but a light jacket for the cooler evening and some sunscreen in the morning will keep you protected. The air quality is \u201cGood\u201d (Category\u202f1), so you can enjoy the outdoors without any concerns."
+  },
+  {
+    "location": "uplb",
+    "date": "2026-12-11",
+    "weather": {
+      "temperature": 25.5,
+      "apparent_temperature": 29.3,
+      "humidity": 91,
+      "precipitation": 0.0,
+      "condition": "Clear",
+      "wind_speed": 5.8,
+      "uv_index": 0.0,
+      "us_aqi_category": 1,
+      "pm10": 6.2,
+      "pm2_5": 5.3
+    },
+    "forecast": {
+      "date": "2026-12-12",
+      "temperature_max": 30.8,
+      "temperature_min": 22.7,
+      "precipitation_probability_max": 45,
+      "condition": "Patchy rain nearby",
+      "uv_index_max": 8.7
+    },
+    "air_quality": {
+      "pm10": 6.2,
+      "pm2_5": 5.3,
+      "us_aqi_category": 1
+    },
+    "recommendation_rule": {
+      "clothing": "Wear light clothing, like shorts and a t-shirt.",
+      "sun_protection": "Low UV index. Minimal sun protection required.",
+      "rain_gear": "Moderate chance of rain. Bring an umbrella and waterproof clothing.",
+      "air_quality": "Air quality is good. No precautions needed."
+    },
+    "recommendation_llm": "It\u2019s going to be warm and humid today, so light, breathable clothing and a hat will keep you comfortable. Bring an umbrella or a quick\u2011dry rain jacket for tomorrow\u2019s 45\u202f% chance of rain, but sunscreen isn\u2019t needed right now with a UV index of 0.0. Air quality is good (category\u202f1), so there\u2019s no need for extra precautions."
   }
 ]
