@@ -8962,5 +8962,113 @@
       "air_quality": "Air quality is good. No precautions needed."
     },
     "recommendation_llm": "It\u2019ll be hot and humid today, so wear light, breathable clothing and a hat to stay cool. Bring an umbrella or raincoat for tomorrow, as the 53% chance of rain makes showers likely, and don\u2019t forget sunscreen (UV\u202f6) for any sunny spells. Air quality is excellent (category\u202f1), so no special precautions are needed."
+  },
+  {
+    "location": "makati",
+    "date": "2026-12-25",
+    "weather": {
+      "temperature": 29.5,
+      "apparent_temperature": 32.8,
+      "humidity": 65,
+      "precipitation": 0.07,
+      "condition": "Patchy rain nearby",
+      "wind_speed": 7.2,
+      "uv_index": 6.0,
+      "us_aqi_category": 1,
+      "pm10": 6.6,
+      "pm2_5": 5.3
+    },
+    "forecast": {
+      "date": "2026-12-26",
+      "temperature_max": 31.4,
+      "temperature_min": 25.4,
+      "precipitation_probability_max": 36,
+      "condition": "Patchy rain nearby",
+      "uv_index_max": 7.8
+    },
+    "air_quality": {
+      "pm10": 6.6,
+      "pm2_5": 5.3,
+      "us_aqi_category": 1
+    },
+    "recommendation_rule": {
+      "clothing": "Avoid the heat, wear breathable clothing and stay hydrated.",
+      "sun_protection": "High UV index. Wear protective clothing, hat, sunglasses, and sunscreen.",
+      "rain_gear": "Moderate chance of rain. Bring an umbrella and waterproof clothing.",
+      "air_quality": "Air quality is good. No precautions needed."
+    },
+    "recommendation_llm": "It\u2019ll be warm and humid today, so light breathable clothes (shorts, tank top, or a loose sundress) will keep you comfortable.  Bring a lightweight umbrella or a raincoat for a 36\u202f% chance of showers tomorrow, and apply sunscreen (SPF\u202f30+) before heading out.  Air quality is good (category\u202f1), so no extra precautions are needed."
+  },
+  {
+    "location": "baguio",
+    "date": "2026-12-25",
+    "weather": {
+      "temperature": 24.4,
+      "apparent_temperature": 24.3,
+      "humidity": 49,
+      "precipitation": 0.0,
+      "condition": "Sunny",
+      "wind_speed": 5.0,
+      "uv_index": 5.8,
+      "us_aqi_category": 2,
+      "pm10": 20.5,
+      "pm2_5": 16.8
+    },
+    "forecast": {
+      "date": "2026-12-26",
+      "temperature_max": 24.7,
+      "temperature_min": 14.7,
+      "precipitation_probability_max": 78,
+      "condition": "Mist",
+      "uv_index_max": 7.3
+    },
+    "air_quality": {
+      "pm10": 20.5,
+      "pm2_5": 16.8,
+      "us_aqi_category": 2
+    },
+    "recommendation_rule": {
+      "clothing": "Wear comfortable clothing, like a t-shirt and jeans.",
+      "sun_protection": "High UV index. Wear protective clothing, hat, sunglasses, and sunscreen.",
+      "rain_gear": "High chance of rain. Wear waterproof clothing and bring an umbrella.",
+      "air_quality": "Air quality is moderate. Unusually sensitive individuals should consider limiting prolonged outdoor exertion."
+    },
+    "recommendation_llm": "Enjoy a light, breathable outfit today\u2014maybe a short\u2011sleeve tee and shorts\u2014since it\u2019s comfortably warm. Bring an umbrella (there\u2019s a 78\u202f% chance of rain tomorrow) and wear sunscreen for the strong UV index of 5.8. Air quality is good (category\u202f2), so no special precautions are needed."
+  },
+  {
+    "location": "uplb",
+    "date": "2026-12-25",
+    "weather": {
+      "temperature": 29.3,
+      "apparent_temperature": 33.1,
+      "humidity": 68,
+      "precipitation": 0.07,
+      "condition": "Patchy rain nearby",
+      "wind_speed": 6.8,
+      "uv_index": 6.2,
+      "us_aqi_category": 1,
+      "pm10": 8.6,
+      "pm2_5": 6.6
+    },
+    "forecast": {
+      "date": "2026-12-26",
+      "temperature_max": 30.2,
+      "temperature_min": 22.2,
+      "precipitation_probability_max": 53,
+      "condition": "Patchy rain nearby",
+      "uv_index_max": 8.9
+    },
+    "air_quality": {
+      "pm10": 8.6,
+      "pm2_5": 6.6,
+      "us_aqi_category": 1
+    },
+    "recommendation_rule": {
+      "clothing": "Avoid the heat, wear breathable clothing and stay hydrated.",
+      "sun_protection": "High UV index. Wear protective clothing, hat, sunglasses, and sunscreen.",
+      "rain_gear": "Moderate chance of rain. Bring an umbrella and waterproof clothing.",
+      "air_quality": "Air quality is good. No precautions needed."
+    },
+    "recommendation_llm": "The heat will be high tomorrow, so wear light, breathable clothes and a wide\u2011brimmed hat to stay cool. Bring an umbrella or a rain jacket, as there\u2019s about a 50/50 chance of showers, and use sunscreen with SPF\u202f30+ for the sunny periods. Air quality is good (category\u202f1), so no special precautions are needed."
   }
 ]
